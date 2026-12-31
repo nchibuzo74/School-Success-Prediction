@@ -84,3 +84,12 @@ The Power BI Dashboard is offline. Kindly contact me if you need a copy. My cont
 ![Raw Data](https://img.shields.io/badge/Raw_Data-FF6B00?style=for-the-badge&logo=google-analytics&logoColor=white)
 
 ![alt text](image7.png)
+
+## ✉️ Contact
+For questions or collaboration:
+
+GitHub: nchibuzo74
+
+Email: nwankwochibuzosamuel24@gmail.com
+
+LinkedIn: https://www.linkedin.com/in/chibuzo-nwankwo-baa756133
