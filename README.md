@@ -50,7 +50,7 @@ A comprehensive dashboard was developed to visualize:
 - Secondary Summary
 - Raw Data
 
-The Power BI Dashboard is offline and hidden. Kindly contact me if you need a copy. My contact details are below
+The Power BI Dashboard is offline. Kindly contact me if you need a copy. My contact details are below
 
 ### Primary Summary
 
