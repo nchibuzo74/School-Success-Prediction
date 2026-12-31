@@ -52,7 +52,10 @@ A comprehensive dashboard was developed to visualize:
 
 The Power BI Dashboard is offline and hidden. Kindly contact me if you need a copy. My contact details are below
 
-## ![Primary Summary](https://img.shields.io/badge/Primary Summary-FF6B00?style=for-the-badge&logo=google-analytics&logoColor=white)
+### Primary Summary
+
+![Primary Summary](https://img.shields.io/badge/Primary_Summary-FF6B00?style=for-the-badge&logo=google-analytics&logoColor=white)
+
 ![alt text](image1.png)
 ![alt text](image2.png)
 ![alt text](image3.png)
@@ -64,7 +67,10 @@ The Power BI Dashboard is offline and hidden. Kindly contact me if you need a co
 ![alt text](image13.png)
 
 
-## ![Seconday Summary](https://img.shields.io/badge/Secondary Summary-FF6B00?style=for-the-badge&logo=google-analytics&logoColor=white)
+### Secondary Summary
+
+![Secondary Summary](https://img.shields.io/badge/Secondary_Summary-FF6B00?style=for-the-badge&logo=google-analytics&logoColor=white)
+
 ![alt text](image4.png)
 ![alt text](image5.png)
 ![alt text](image6.png)
@@ -73,5 +79,8 @@ The Power BI Dashboard is offline and hidden. Kindly contact me if you need a co
 ![alt text](image16.png)
 
 
-## ![Raw Data](https://img.shields.io/badge/Raw Data-FF6B00?style=for-the-badge&logo=google-analytics&logoColor=white)
+### Raw Data
+
+![Raw Data](https://img.shields.io/badge/Raw_Data-FF6B00?style=for-the-badge&logo=google-analytics&logoColor=white)
+
 ![alt text](image7.png)
