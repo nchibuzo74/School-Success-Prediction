@@ -1,0 +1,8 @@
+Faculty_ID,Faculty,Faculty_Email,Total_Students,Pass_Rate
+1,Faculty of Business and Management,business.advisor@example.edu,25,84.0
+2,Faculty of Education,education.advisor@example.edu,25,68.0
+3,Faculty of Health Sciences,health.sciences@example.edu,25,80.0
+4,Faculty of Humanities,humanities.advisor@example.edu,73,86.3
+5,Faculty of Natural Sciences,natural.sciences@example.edu,50,84.0
+6,Faculty of Science and Technology,science.advisor@example.edu,98,88.8
+7,Faculty of Social Sciences,social.sciences@example.edu,99,87.9

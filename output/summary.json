@@ -1,0 +1,37 @@
+{
+  "acc_base": 0.8080808080808081,
+  "acc_all": 0.8080808080808081,
+  "auc_base": 0.7849206349206349,
+  "auc_all": 0.7706349206349206,
+  "params_base": {
+    "svm__C": 10,
+    "svm__gamma": 1,
+    "svm__kernel": "rbf"
+  },
+  "params_all": {
+    "svm__C": 10,
+    "svm__gamma": 1,
+    "svm__kernel": "rbf"
+  },
+  "n_support_base": [
+    36,
+    111
+  ],
+  "importance": [
+    {
+      "feature": "test_score",
+      "importance_mean": 0.07643097643097643,
+      "importance_std": 0.03137100477142701
+    },
+    {
+      "feature": "study_hours",
+      "importance_mean": 0.07609427609427609,
+      "importance_std": 0.03169993884428233
+    },
+    {
+      "feature": "class_attendance",
+      "importance_mean": 0.07171717171717171,
+      "importance_std": 0.031007523555132106
+    }
+  ]
+}

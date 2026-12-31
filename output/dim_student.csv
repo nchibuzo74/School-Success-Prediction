@@ -1,0 +1,396 @@
+student_id,Student_Name,Student_Email,Department,Faculty,Enrollment_Year,Student_Level,Prior_GPA,Prior_Standing
+1001,James Smith,jamessmith@student.example.edu,Sociology,Faculty of Social Sciences,2021,Sophomore (4-Year),2.85,Satisfactory
+1002,Mary Johnson,mjohnson@student.example.edu,Political Science,Faculty of Social Sciences,2022,Senior (4-Year),2.18,Warning
+1003,John Williams,williams.john@student.example.edu,History,Faculty of Humanities,2023,Junior (4-Year),3.47,Good
+1004,Patricia Brown,patricia.brown@student.example.edu,English,Faculty of Humanities,2020,Senior (4-Year),3.58,Excellent
+1005,Robert Jones,robertjones@student.example.edu,Philosophy,Faculty of Humanities,2021,Senior (4-Year),2.41,Warning
+1006,Jennifer Garcia,jgarcia@student.example.edu,Education,Faculty of Education,2022,Senior (3-Year),2.53,Satisfactory
+1007,Michael Miller,miller.michael@student.example.edu,Nursing,Faculty of Health Sciences,2023,Senior (3-Year),3.18,Good
+1008,Linda Davis,linda.davis@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Junior (4-Year),2.69,Satisfactory
+1009,William Rodriguez,williamrodriguez@student.example.edu,Engineering,Faculty of Science and Technology,2021,Senior (4-Year),2.45,Warning
+1010,Elizabeth Martinez,emartinez@student.example.edu,Business Administration,Faculty of Business and Management,2022,Senior (3-Year),2.53,Satisfactory
+1011,David Hernandez,hernandez.david@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Junior (4-Year),2.89,Satisfactory
+1012,Barbara Lopez,barbara.lopez@student.example.edu,Physics,Faculty of Science and Technology,2020,Senior (4-Year),2.66,Satisfactory
+1013,Richard Wilson,richardwilson@student.example.edu,Biology,Faculty of Natural Sciences,2021,Senior (4-Year),2.91,Satisfactory
+1014,Susan Anderson,sanderson@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Senior (4-Year),2.89,Satisfactory
+1015,Joseph Thomas,thomas.joseph@student.example.edu,Economics,Faculty of Social Sciences,2023,Freshman (4-Year),2.52,Satisfactory
+1016,Jessica Taylor,jessica.taylor@student.example.edu,Psychology,Faculty of Social Sciences,2020,Senior (4-Year),2.51,Satisfactory
+1017,Thomas Moore,thomasmoore@student.example.edu,Sociology,Faculty of Social Sciences,2021,Senior (4-Year),2.84,Satisfactory
+1018,Sarah Jackson,sjackson@student.example.edu,Political Science,Faculty of Social Sciences,2022,Senior (4-Year),2.76,Satisfactory
+1019,Charles Martin,martin.charles@student.example.edu,History,Faculty of Humanities,2023,Junior (4-Year),3.08,Good
+1021,Karen Lee,karenlee@student.example.edu,Philosophy,Faculty of Humanities,2021,Senior (4-Year),2.4,Warning
+1022,Christopher Perez,cperez@student.example.edu,Education,Faculty of Education,2022,Sophomore (3-Year),3.13,Good
+1023,Nancy Thompson,thompson.nancy@student.example.edu,Nursing,Faculty of Health Sciences,2023,Senior (3-Year),2.95,Satisfactory
+1025,Daniel White,danielwhite@student.example.edu,Engineering,Faculty of Science and Technology,2021,Senior (4-Year),2.15,Warning
+1026,Lisa Harris,lharris@student.example.edu,Business Administration,Faculty of Business and Management,2022,Senior (3-Year),2.4,Warning
+1027,Matthew Sanchez,sanchez.matthew@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Junior (4-Year),3.07,Good
+1028,Betty Clark,betty.clark@student.example.edu,Physics,Faculty of Science and Technology,2020,Senior (4-Year),3.21,Good
+1029,Anthony Ramirez,anthonyramirez@student.example.edu,Biology,Faculty of Natural Sciences,2021,Sophomore (4-Year),2.92,Satisfactory
+1030,Helen Lewis,hlewis@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Senior (4-Year),2.51,Satisfactory
+1031,Mark Robinson,robinson.mark@student.example.edu,Economics,Faculty of Social Sciences,2023,Junior (4-Year),3.56,Excellent
+1032,Sandra Walker,sandra.walker@student.example.edu,Psychology,Faculty of Social Sciences,2020,Senior (4-Year),3.07,Good
+1033,James Smith,jamessmith@student.example.edu,Sociology,Faculty of Social Sciences,2021,Senior (4-Year),2.25,Warning
+1034,Mary Johnson,mjohnson@student.example.edu,Political Science,Faculty of Social Sciences,2022,Senior (4-Year),2.6,Satisfactory
+1035,John Williams,williams.john@student.example.edu,History,Faculty of Humanities,2023,Junior (4-Year),3.03,Good
+1036,Patricia Brown,patricia.brown@student.example.edu,English,Faculty of Humanities,2020,Junior (4-Year),2.81,Satisfactory
+1037,Robert Jones,robertjones@student.example.edu,Philosophy,Faculty of Humanities,2021,Senior (4-Year),2.84,Satisfactory
+1038,Jennifer Garcia,jgarcia@student.example.edu,Education,Faculty of Education,2022,Senior (3-Year),2.5,Satisfactory
+1039,Michael Miller,miller.michael@student.example.edu,Nursing,Faculty of Health Sciences,2023,Senior (3-Year),2.94,Satisfactory
+1040,Linda Davis,linda.davis@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Senior (4-Year),2.7,Satisfactory
+1041,William Rodriguez,williamrodriguez@student.example.edu,Engineering,Faculty of Science and Technology,2021,Senior (4-Year),3.32,Good
+1042,Elizabeth Martinez,emartinez@student.example.edu,Business Administration,Faculty of Business and Management,2022,Senior (3-Year),3.16,Good
+1043,David Hernandez,hernandez.david@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Sophomore (4-Year),3.21,Good
+1044,Barbara Lopez,barbara.lopez@student.example.edu,Physics,Faculty of Science and Technology,2020,Senior (4-Year),3.12,Good
+1045,Richard Wilson,richardwilson@student.example.edu,Biology,Faculty of Natural Sciences,2021,Senior (4-Year),2.88,Satisfactory
+1046,Susan Anderson,sanderson@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Senior (4-Year),2.8,Satisfactory
+1047,Joseph Thomas,thomas.joseph@student.example.edu,Economics,Faculty of Social Sciences,2023,Junior (4-Year),3.7,Excellent
+1048,Jessica Taylor,jessica.taylor@student.example.edu,Psychology,Faculty of Social Sciences,2020,Senior (4-Year),2.97,Satisfactory
+1049,Thomas Moore,thomasmoore@student.example.edu,Sociology,Faculty of Social Sciences,2021,Senior (4-Year),3.0,Good
+1050,Sarah Jackson,sjackson@student.example.edu,Political Science,Faculty of Social Sciences,2022,Sophomore (4-Year),3.38,Good
+1051,Charles Martin,martin.charles@student.example.edu,History,Faculty of Humanities,2023,Junior (4-Year),2.94,Satisfactory
+1052,Karen Lee,karen.lee@student.example.edu,English,Faculty of Humanities,2020,Senior (4-Year),2.68,Satisfactory
+1053,Christopher Perez,christopherperez@student.example.edu,Philosophy,Faculty of Humanities,2021,Senior (4-Year),2.8,Satisfactory
+1054,Nancy Thompson,nthompson@student.example.edu,Education,Faculty of Education,2022,Senior (3-Year),2.91,Satisfactory
+1055,Daniel White,white.daniel@student.example.edu,Nursing,Faculty of Health Sciences,2023,Senior (3-Year),2.61,Satisfactory
+1056,Lisa Harris,lisa.harris@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Senior (4-Year),2.75,Satisfactory
+1057,Matthew Sanchez,matthewsanchez@student.example.edu,Engineering,Faculty of Science and Technology,2021,Sophomore (4-Year),3.17,Good
+1058,Betty Clark,bclark@student.example.edu,Business Administration,Faculty of Business and Management,2022,Senior (3-Year),3.64,Excellent
+1059,Anthony Ramirez,ramirez.anthony@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Sophomore (4-Year),1.92,Probation
+1060,Helen Lewis,helen.lewis@student.example.edu,Physics,Faculty of Science and Technology,2020,Senior (4-Year),3.34,Good
+1061,Mark Robinson,markrobinson@student.example.edu,Biology,Faculty of Natural Sciences,2021,Senior (4-Year),2.06,Warning
+1062,Sandra Walker,swalker@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Senior (4-Year),2.48,Warning
+1063,James Smith,smith.james@student.example.edu,Economics,Faculty of Social Sciences,2023,Junior (4-Year),2.62,Satisfactory
+1064,Mary Johnson,mary.johnson@student.example.edu,Psychology,Faculty of Social Sciences,2020,Junior (4-Year),2.83,Satisfactory
+1065,John Williams,johnwilliams@student.example.edu,Sociology,Faculty of Social Sciences,2021,Senior (4-Year),2.62,Satisfactory
+1066,Patricia Brown,pbrown@student.example.edu,Political Science,Faculty of Social Sciences,2022,Senior (4-Year),3.08,Good
+1067,Robert Jones,jones.robert@student.example.edu,History,Faculty of Humanities,2023,Junior (4-Year),2.53,Satisfactory
+1068,Jennifer Garcia,jennifer.garcia@student.example.edu,English,Faculty of Humanities,2020,Senior (4-Year),3.08,Good
+1069,Michael Miller,michaelmiller@student.example.edu,Philosophy,Faculty of Humanities,2021,Senior (4-Year),3.18,Good
+1070,Linda Davis,ldavis@student.example.edu,Education,Faculty of Education,2022,Senior (3-Year),2.86,Satisfactory
+1071,William Rodriguez,rodriguez.william@student.example.edu,Nursing,Faculty of Health Sciences,2023,Freshman (3-Year),2.54,Satisfactory
+1072,Elizabeth Martinez,elizabeth.martinez@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Senior (4-Year),1.99,Probation
+1073,David Hernandez,davidhernandez@student.example.edu,Engineering,Faculty of Science and Technology,2021,Senior (4-Year),2.71,Satisfactory
+1074,Barbara Lopez,blopez@student.example.edu,Business Administration,Faculty of Business and Management,2022,Senior (3-Year),3.4,Good
+1075,Richard Wilson,wilson.richard@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Junior (4-Year),2.53,Satisfactory
+1076,Susan Anderson,susan.anderson@student.example.edu,Physics,Faculty of Science and Technology,2020,Senior (4-Year),2.94,Satisfactory
+1077,Joseph Thomas,josephthomas@student.example.edu,Biology,Faculty of Natural Sciences,2021,Senior (4-Year),2.29,Warning
+1078,Jessica Taylor,jtaylor@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Sophomore (4-Year),2.9,Satisfactory
+1079,Thomas Moore,moore.thomas@student.example.edu,Economics,Faculty of Social Sciences,2023,Junior (4-Year),3.1,Good
+1080,Sarah Jackson,sarah.jackson@student.example.edu,Psychology,Faculty of Social Sciences,2020,Senior (4-Year),2.98,Satisfactory
+1081,Charles Martin,charlesmartin@student.example.edu,Sociology,Faculty of Social Sciences,2021,Senior (4-Year),3.14,Good
+1082,Karen Lee,klee@student.example.edu,Political Science,Faculty of Social Sciences,2022,Senior (4-Year),2.6,Satisfactory
+1083,Christopher Perez,perez.christopher@student.example.edu,History,Faculty of Humanities,2023,Junior (4-Year),2.42,Warning
+1084,Nancy Thompson,nancy.thompson@student.example.edu,English,Faculty of Humanities,2020,Senior (4-Year),2.57,Satisfactory
+1085,Daniel White,danielwhite@student.example.edu,Philosophy,Faculty of Humanities,2021,Sophomore (4-Year),2.41,Warning
+1086,Lisa Harris,lharris@student.example.edu,Education,Faculty of Education,2022,Senior (3-Year),3.0,Good
+1087,Matthew Sanchez,sanchez.matthew@student.example.edu,Nursing,Faculty of Health Sciences,2023,Senior (3-Year),2.72,Satisfactory
+1088,Betty Clark,betty.clark@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Senior (4-Year),2.71,Satisfactory
+1089,Anthony Ramirez,anthonyramirez@student.example.edu,Engineering,Faculty of Science and Technology,2021,Senior (4-Year),2.53,Satisfactory
+1090,Helen Lewis,hlewis@student.example.edu,Business Administration,Faculty of Business and Management,2022,Senior (3-Year),2.77,Satisfactory
+1091,Mark Robinson,robinson.mark@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Junior (4-Year),2.95,Satisfactory
+1092,Sandra Walker,sandra.walker@student.example.edu,Physics,Faculty of Science and Technology,2020,Junior (4-Year),2.83,Satisfactory
+1093,James Smith,jamessmith@student.example.edu,Biology,Faculty of Natural Sciences,2021,Senior (4-Year),2.58,Satisfactory
+1094,Mary Johnson,mjohnson@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Senior (4-Year),3.09,Good
+1095,John Williams,williams.john@student.example.edu,Economics,Faculty of Social Sciences,2023,Sophomore (4-Year),1.94,Probation
+1096,Patricia Brown,patricia.brown@student.example.edu,Psychology,Faculty of Social Sciences,2020,Senior (4-Year),2.58,Satisfactory
+1097,Robert Jones,robertjones@student.example.edu,Sociology,Faculty of Social Sciences,2021,Senior (4-Year),1.88,Probation
+1098,Jennifer Garcia,jgarcia@student.example.edu,Political Science,Faculty of Social Sciences,2022,Senior (4-Year),1.93,Probation
+1099,Michael Miller,miller.michael@student.example.edu,History,Faculty of Humanities,2023,Freshman (4-Year),2.95,Satisfactory
+1100,Linda Davis,linda.davis@student.example.edu,English,Faculty of Humanities,2020,Senior (4-Year),2.01,Warning
+1101,William Rodriguez,williamrodriguez@student.example.edu,Philosophy,Faculty of Humanities,2021,Senior (4-Year),2.97,Satisfactory
+1102,Elizabeth Martinez,emartinez@student.example.edu,Education,Faculty of Education,2022,Senior (3-Year),3.46,Good
+1103,David Hernandez,hernandez.david@student.example.edu,Nursing,Faculty of Health Sciences,2023,Senior (3-Year),2.32,Warning
+1104,Barbara Lopez,barbara.lopez@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Senior (4-Year),3.27,Good
+1105,Richard Wilson,richardwilson@student.example.edu,Engineering,Faculty of Science and Technology,2021,Senior (4-Year),2.0,Warning
+1106,Susan Anderson,sanderson@student.example.edu,Business Administration,Faculty of Business and Management,2022,Sophomore (3-Year),3.05,Good
+1107,Joseph Thomas,thomas.joseph@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Junior (4-Year),2.69,Satisfactory
+1108,Jessica Taylor,jessica.taylor@student.example.edu,Physics,Faculty of Science and Technology,2020,Senior (4-Year),2.55,Satisfactory
+1109,Thomas Moore,thomasmoore@student.example.edu,Biology,Faculty of Natural Sciences,2021,Senior (4-Year),3.52,Excellent
+1110,Sarah Jackson,sjackson@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Senior (4-Year),2.01,Warning
+1111,Charles Martin,martin.charles@student.example.edu,Economics,Faculty of Social Sciences,2023,Junior (4-Year),2.72,Satisfactory
+1112,Karen Lee,karen.lee@student.example.edu,Psychology,Faculty of Social Sciences,2020,Senior (4-Year),3.0,Good
+1113,Christopher Perez,christopherperez@student.example.edu,Sociology,Faculty of Social Sciences,2021,Sophomore (4-Year),2.39,Warning
+1114,Nancy Thompson,nthompson@student.example.edu,Political Science,Faculty of Social Sciences,2022,Senior (4-Year),2.12,Warning
+1115,Daniel White,white.daniel@student.example.edu,History,Faculty of Humanities,2023,Junior (4-Year),3.23,Good
+1116,Lisa Harris,lisa.harris@student.example.edu,English,Faculty of Humanities,2020,Senior (4-Year),3.46,Good
+1117,Matthew Sanchez,matthewsanchez@student.example.edu,Philosophy,Faculty of Humanities,2021,Senior (4-Year),3.34,Good
+1118,Betty Clark,bclark@student.example.edu,Education,Faculty of Education,2022,Senior (3-Year),2.97,Satisfactory
+1119,Anthony Ramirez,ramirez.anthony@student.example.edu,Nursing,Faculty of Health Sciences,2023,Senior (3-Year),3.92,Excellent
+1120,Helen Lewis,helen.lewis@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Junior (4-Year),2.28,Warning
+1121,Mark Robinson,markrobinson@student.example.edu,Engineering,Faculty of Science and Technology,2021,Senior (4-Year),2.49,Warning
+1122,Sandra Walker,swalker@student.example.edu,Business Administration,Faculty of Business and Management,2022,Senior (3-Year),2.77,Satisfactory
+1123,James Smith,smith.james@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Junior (4-Year),3.29,Good
+1124,Mary Johnson,mary.johnson@student.example.edu,Physics,Faculty of Science and Technology,2020,Senior (4-Year),3.06,Good
+1125,John Williams,johnwilliams@student.example.edu,Biology,Faculty of Natural Sciences,2021,Senior (4-Year),3.6,Excellent
+1126,Patricia Brown,pbrown@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Senior (4-Year),3.12,Good
+1127,Robert Jones,jones.robert@student.example.edu,Economics,Faculty of Social Sciences,2023,Sophomore (4-Year),3.69,Excellent
+1128,Jennifer Garcia,jennifer.garcia@student.example.edu,Psychology,Faculty of Social Sciences,2020,Senior (4-Year),2.94,Satisfactory
+1129,Michael Miller,michaelmiller@student.example.edu,Sociology,Faculty of Social Sciences,2021,Senior (4-Year),2.38,Warning
+1130,Linda Davis,ldavis@student.example.edu,Political Science,Faculty of Social Sciences,2022,Senior (4-Year),2.58,Satisfactory
+1131,William Rodriguez,rodriguez.william@student.example.edu,History,Faculty of Humanities,2023,Junior (4-Year),2.68,Satisfactory
+1132,Elizabeth Martinez,elizabeth.martinez@student.example.edu,English,Faculty of Humanities,2020,Senior (4-Year),2.21,Warning
+1133,David Hernandez,davidhernandez@student.example.edu,Philosophy,Faculty of Humanities,2021,Senior (4-Year),3.03,Good
+1134,Barbara Lopez,blopez@student.example.edu,Education,Faculty of Education,2022,Sophomore (3-Year),3.24,Good
+1135,Richard Wilson,wilson.richard@student.example.edu,Nursing,Faculty of Health Sciences,2023,Sophomore (3-Year),1.95,Probation
+1136,Susan Anderson,susan.anderson@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Senior (4-Year),2.77,Satisfactory
+1137,Joseph Thomas,josephthomas@student.example.edu,Engineering,Faculty of Science and Technology,2021,Senior (4-Year),2.46,Warning
+1138,Jessica Taylor,jtaylor@student.example.edu,Business Administration,Faculty of Business and Management,2022,Senior (3-Year),3.62,Excellent
+1139,Thomas Moore,moore.thomas@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Junior (4-Year),3.43,Good
+1140,Sarah Jackson,sarah.jackson@student.example.edu,Physics,Faculty of Science and Technology,2020,Senior (4-Year),3.94,Excellent
+1141,Charles Martin,charlesmartin@student.example.edu,Biology,Faculty of Natural Sciences,2021,Sophomore (4-Year),3.03,Good
+1142,Karen Lee,klee@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Senior (4-Year),2.33,Warning
+1143,Christopher Perez,perez.christopher@student.example.edu,Economics,Faculty of Social Sciences,2023,Junior (4-Year),2.21,Warning
+1144,Nancy Thompson,nancy.thompson@student.example.edu,Psychology,Faculty of Social Sciences,2020,Senior (4-Year),3.49,Good
+1145,Daniel White,danielwhite@student.example.edu,Sociology,Faculty of Social Sciences,2021,Senior (4-Year),2.26,Warning
+1146,Lisa Harris,lharris@student.example.edu,Political Science,Faculty of Social Sciences,2022,Senior (4-Year),2.63,Satisfactory
+1147,Matthew Sanchez,sanchez.matthew@student.example.edu,History,Faculty of Humanities,2023,Junior (4-Year),2.77,Satisfactory
+1148,Betty Clark,betty.clark@student.example.edu,English,Faculty of Humanities,2020,Junior (4-Year),2.14,Warning
+1149,Anthony Ramirez,anthonyramirez@student.example.edu,Philosophy,Faculty of Humanities,2021,Senior (4-Year),3.21,Good
+1150,Helen Lewis,hlewis@student.example.edu,Education,Faculty of Education,2022,Senior (3-Year),1.86,Probation
+1151,Mark Robinson,robinson.mark@student.example.edu,Nursing,Faculty of Health Sciences,2023,Senior (3-Year),2.54,Satisfactory
+1152,Sandra Walker,sandra.walker@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Senior (4-Year),2.68,Satisfactory
+1153,James Smith,jamessmith@student.example.edu,Engineering,Faculty of Science and Technology,2021,Senior (4-Year),2.4,Warning
+1154,Mary Johnson,mjohnson@student.example.edu,Business Administration,Faculty of Business and Management,2022,Senior (3-Year),2.7,Satisfactory
+1155,John Williams,williams.john@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Freshman (4-Year),2.52,Satisfactory
+1156,Patricia Brown,patricia.brown@student.example.edu,Physics,Faculty of Science and Technology,2020,Senior (4-Year),3.9,Excellent
+1157,Robert Jones,robertjones@student.example.edu,Biology,Faculty of Natural Sciences,2021,Senior (4-Year),2.77,Satisfactory
+1158,Jennifer Garcia,jgarcia@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Senior (4-Year),3.52,Excellent
+1159,Michael Miller,miller.michael@student.example.edu,Economics,Faculty of Social Sciences,2023,Junior (4-Year),2.89,Satisfactory
+1160,Linda Davis,linda.davis@student.example.edu,Psychology,Faculty of Social Sciences,2020,Senior (4-Year),2.48,Warning
+1161,William Rodriguez,williamrodriguez@student.example.edu,Sociology,Faculty of Social Sciences,2021,Senior (4-Year),2.62,Satisfactory
+1162,Elizabeth Martinez,emartinez@student.example.edu,Political Science,Faculty of Social Sciences,2022,Sophomore (4-Year),2.78,Satisfactory
+1163,David Hernandez,hernandez.david@student.example.edu,History,Faculty of Humanities,2023,Junior (4-Year),3.27,Good
+1164,Barbara Lopez,barbara.lopez@student.example.edu,English,Faculty of Humanities,2020,Senior (4-Year),2.57,Satisfactory
+1165,Richard Wilson,richardwilson@student.example.edu,Philosophy,Faculty of Humanities,2021,Senior (4-Year),3.52,Excellent
+1166,Susan Anderson,sanderson@student.example.edu,Education,Faculty of Education,2022,Senior (3-Year),2.1,Warning
+1167,Joseph Thomas,thomas.joseph@student.example.edu,Nursing,Faculty of Health Sciences,2023,Senior (3-Year),3.34,Good
+1168,Jessica Taylor,jessica.taylor@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Senior (4-Year),2.84,Satisfactory
+1169,Thomas Moore,thomasmoore@student.example.edu,Engineering,Faculty of Science and Technology,2021,Sophomore (4-Year),3.25,Good
+1170,Sarah Jackson,sjackson@student.example.edu,Business Administration,Faculty of Business and Management,2022,Senior (3-Year),3.25,Good
+1171,Charles Martin,martin.charles@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Junior (4-Year),2.31,Warning
+1172,Karen Lee,karen.lee@student.example.edu,Physics,Faculty of Science and Technology,2020,Senior (4-Year),2.85,Satisfactory
+1173,Christopher Perez,christopherperez@student.example.edu,Biology,Faculty of Natural Sciences,2021,Senior (4-Year),2.59,Satisfactory
+1174,Nancy Thompson,nthompson@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Senior (4-Year),2.25,Warning
+1175,Daniel White,white.daniel@student.example.edu,Economics,Faculty of Social Sciences,2023,Junior (4-Year),2.12,Warning
+1176,Lisa Harris,lisa.harris@student.example.edu,Psychology,Faculty of Social Sciences,2020,Junior (4-Year),2.57,Satisfactory
+1177,Matthew Sanchez,matthewsanchez@student.example.edu,Sociology,Faculty of Social Sciences,2021,Senior (4-Year),3.97,Excellent
+1178,Betty Clark,bclark@student.example.edu,Political Science,Faculty of Social Sciences,2022,Senior (4-Year),3.14,Good
+1179,Anthony Ramirez,ramirez.anthony@student.example.edu,History,Faculty of Humanities,2023,Junior (4-Year),2.45,Warning
+1180,Helen Lewis,helen.lewis@student.example.edu,English,Faculty of Humanities,2020,Senior (4-Year),3.41,Good
+1181,Mark Robinson,markrobinson@student.example.edu,Philosophy,Faculty of Humanities,2021,Senior (4-Year),3.15,Good
+1182,Sandra Walker,swalker@student.example.edu,Education,Faculty of Education,2022,Senior (3-Year),2.98,Satisfactory
+1183,James Smith,smith.james@student.example.edu,Nursing,Faculty of Health Sciences,2023,Freshman (3-Year),2.84,Satisfactory
+1184,Mary Johnson,mary.johnson@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Senior (4-Year),3.17,Good
+1185,John Williams,johnwilliams@student.example.edu,Engineering,Faculty of Science and Technology,2021,Senior (4-Year),2.99,Satisfactory
+1186,Patricia Brown,pbrown@student.example.edu,Business Administration,Faculty of Business and Management,2022,Senior (3-Year),3.96,Excellent
+1187,Robert Jones,jones.robert@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Junior (4-Year),2.41,Warning
+1188,Jennifer Garcia,jennifer.garcia@student.example.edu,Physics,Faculty of Science and Technology,2020,Senior (4-Year),2.5,Satisfactory
+1189,Michael Miller,michaelmiller@student.example.edu,Biology,Faculty of Natural Sciences,2021,Senior (4-Year),2.37,Warning
+1190,Linda Davis,ldavis@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Sophomore (4-Year),3.58,Excellent
+1191,William Rodriguez,rodriguez.william@student.example.edu,Economics,Faculty of Social Sciences,2023,Junior (4-Year),3.43,Good
+1192,Elizabeth Martinez,elizabeth.martinez@student.example.edu,Psychology,Faculty of Social Sciences,2020,Senior (4-Year),2.87,Satisfactory
+1194,David Hernandez,dhernandez@student.example.edu,Political Science,Faculty of Social Sciences,2022,Senior (4-Year),3.47,Good
+1195,Barbara Lopez,lopez.barbara@student.example.edu,History,Faculty of Humanities,2023,Junior (4-Year),2.41,Warning
+1196,Richard Wilson,richard.wilson@student.example.edu,English,Faculty of Humanities,2020,Senior (4-Year),2.58,Satisfactory
+1197,Susan Anderson,susananderson@student.example.edu,Philosophy,Faculty of Humanities,2021,Sophomore (4-Year),2.99,Satisfactory
+1198,Joseph Thomas,jthomas@student.example.edu,Education,Faculty of Education,2022,Senior (3-Year),2.86,Satisfactory
+1199,Jessica Taylor,taylor.jessica@student.example.edu,Nursing,Faculty of Health Sciences,2023,Senior (3-Year),3.0,Good
+1200,Thomas Moore,thomas.moore@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Senior (4-Year),2.61,Satisfactory
+1201,Sarah Jackson,sarahjackson@student.example.edu,Engineering,Faculty of Science and Technology,2021,Senior (4-Year),3.07,Good
+1202,Charles Martin,cmartin@student.example.edu,Business Administration,Faculty of Business and Management,2022,Senior (3-Year),3.18,Good
+1203,Karen Lee,lee.karen@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Junior (4-Year),2.72,Satisfactory
+1204,Christopher Perez,christopher.perez@student.example.edu,Physics,Faculty of Science and Technology,2020,Junior (4-Year),3.26,Good
+1205,Nancy Thompson,nancythompson@student.example.edu,Biology,Faculty of Natural Sciences,2021,Senior (4-Year),2.08,Warning
+1206,Daniel White,dwhite@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Senior (4-Year),3.2,Good
+1207,Lisa Harris,harris.lisa@student.example.edu,Economics,Faculty of Social Sciences,2023,Junior (4-Year),2.99,Satisfactory
+1208,Matthew Sanchez,matthew.sanchez@student.example.edu,Psychology,Faculty of Social Sciences,2020,Senior (4-Year),2.07,Warning
+1209,Betty Clark,bettyclark@student.example.edu,Sociology,Faculty of Social Sciences,2021,Senior (4-Year),2.3,Warning
+1210,Anthony Ramirez,aramirez@student.example.edu,Political Science,Faculty of Social Sciences,2022,Senior (4-Year),2.99,Satisfactory
+1211,Helen Lewis,lewis.helen@student.example.edu,History,Faculty of Humanities,2023,Freshman (4-Year),2.91,Satisfactory
+1212,Mark Robinson,mark.robinson@student.example.edu,English,Faculty of Humanities,2020,Senior (4-Year),2.81,Satisfactory
+1213,Sandra Walker,sandrawalker@student.example.edu,Philosophy,Faculty of Humanities,2021,Senior (4-Year),3.35,Good
+1214,James Smith,jsmith@student.example.edu,Education,Faculty of Education,2022,Senior (3-Year),2.44,Warning
+1215,Mary Johnson,johnson.mary@student.example.edu,Nursing,Faculty of Health Sciences,2023,Senior (3-Year),2.61,Satisfactory
+1216,John Williams,john.williams@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Senior (4-Year),3.05,Good
+1217,Patricia Brown,patriciabrown@student.example.edu,Engineering,Faculty of Science and Technology,2021,Senior (4-Year),3.3,Good
+1218,Robert Jones,rjones@student.example.edu,Business Administration,Faculty of Business and Management,2022,Sophomore (3-Year),3.29,Good
+1219,Jennifer Garcia,garcia.jennifer@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Junior (4-Year),2.8,Satisfactory
+1220,Michael Miller,michael.miller@student.example.edu,Physics,Faculty of Science and Technology,2020,Senior (4-Year),2.75,Satisfactory
+1221,Linda Davis,lindadavis@student.example.edu,Biology,Faculty of Natural Sciences,2021,Senior (4-Year),2.75,Satisfactory
+1222,William Rodriguez,wrodriguez@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Senior (4-Year),2.94,Satisfactory
+1223,Elizabeth Martinez,martinez.elizabeth@student.example.edu,Economics,Faculty of Social Sciences,2023,Junior (4-Year),3.08,Good
+1224,David Hernandez,david.hernandez@student.example.edu,Psychology,Faculty of Social Sciences,2020,Senior (4-Year),2.97,Satisfactory
+1225,Barbara Lopez,barbaralopez@student.example.edu,Sociology,Faculty of Social Sciences,2021,Sophomore (4-Year),2.07,Warning
+1226,Richard Wilson,rwilson@student.example.edu,Political Science,Faculty of Social Sciences,2022,Senior (4-Year),2.93,Satisfactory
+1228,Susan Anderson,susan.anderson@student.example.edu,English,Faculty of Humanities,2020,Senior (4-Year),3.45,Good
+1229,Joseph Thomas,josephthomas@student.example.edu,Philosophy,Faculty of Humanities,2021,Senior (4-Year),2.3,Warning
+1230,Jessica Taylor,jtaylor@student.example.edu,Education,Faculty of Education,2022,Senior (3-Year),2.92,Satisfactory
+1231,Thomas Moore,moore.thomas@student.example.edu,Nursing,Faculty of Health Sciences,2023,Senior (3-Year),2.77,Satisfactory
+1232,Sarah Jackson,sarah.jackson@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Junior (4-Year),2.76,Satisfactory
+1233,Charles Martin,charlesmartin@student.example.edu,Engineering,Faculty of Science and Technology,2021,Senior (4-Year),2.67,Satisfactory
+1234,Karen Lee,klee@student.example.edu,Business Administration,Faculty of Business and Management,2022,Senior (3-Year),3.36,Good
+1235,Christopher Perez,perez.christopher@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Junior (4-Year),2.26,Warning
+1236,Nancy Thompson,nancy.thompson@student.example.edu,Physics,Faculty of Science and Technology,2020,Senior (4-Year),2.61,Satisfactory
+1237,Daniel White,danielwhite@student.example.edu,Biology,Faculty of Natural Sciences,2021,Senior (4-Year),2.23,Warning
+1238,Lisa Harris,lharris@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Senior (4-Year),2.4,Warning
+1239,Matthew Sanchez,sanchez.matthew@student.example.edu,Economics,Faculty of Social Sciences,2023,Sophomore (4-Year),3.13,Good
+1240,Betty Clark,betty.clark@student.example.edu,Psychology,Faculty of Social Sciences,2020,Senior (4-Year),3.0,Good
+1241,Anthony Ramirez,anthonyramirez@student.example.edu,Sociology,Faculty of Social Sciences,2021,Senior (4-Year),1.7,Probation
+1242,Helen Lewis,hlewis@student.example.edu,Political Science,Faculty of Social Sciences,2022,Senior (4-Year),3.18,Good
+1243,Mark Robinson,robinson.mark@student.example.edu,History,Faculty of Humanities,2023,Junior (4-Year),2.45,Warning
+1244,Sandra Walker,sandra.walker@student.example.edu,English,Faculty of Humanities,2020,Senior (4-Year),2.49,Warning
+1245,James Smith,jamessmith@student.example.edu,Philosophy,Faculty of Humanities,2021,Senior (4-Year),3.32,Good
+1246,Mary Johnson,mjohnson@student.example.edu,Education,Faculty of Education,2022,Sophomore (3-Year),2.1,Warning
+1247,John Williams,williams.john@student.example.edu,Nursing,Faculty of Health Sciences,2023,Senior (3-Year),2.47,Warning
+1248,Patricia Brown,patricia.brown@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Senior (4-Year),3.68,Excellent
+1249,Robert Jones,robertjones@student.example.edu,Engineering,Faculty of Science and Technology,2021,Senior (4-Year),3.56,Excellent
+1250,Jennifer Garcia,jgarcia@student.example.edu,Business Administration,Faculty of Business and Management,2022,Senior (3-Year),2.39,Warning
+1251,Michael Miller,miller.michael@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Junior (4-Year),2.54,Satisfactory
+1252,Linda Davis,linda.davis@student.example.edu,Physics,Faculty of Science and Technology,2020,Senior (4-Year),2.8,Satisfactory
+1253,William Rodriguez,williamrodriguez@student.example.edu,Biology,Faculty of Natural Sciences,2021,Junior (4-Year),4.0,Excellent
+1254,Elizabeth Martinez,emartinez@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Senior (4-Year),3.0,Good
+1255,David Hernandez,hernandez.david@student.example.edu,Economics,Faculty of Social Sciences,2023,Junior (4-Year),2.25,Warning
+1256,Barbara Lopez,barbara.lopez@student.example.edu,Psychology,Faculty of Social Sciences,2020,Senior (4-Year),3.74,Excellent
+1257,Richard Wilson,richardwilson@student.example.edu,Sociology,Faculty of Social Sciences,2021,Senior (4-Year),3.39,Good
+1258,Susan Anderson,sanderson@student.example.edu,Political Science,Faculty of Social Sciences,2022,Senior (4-Year),3.04,Good
+1259,Joseph Thomas,thomas.joseph@student.example.edu,History,Faculty of Humanities,2023,Junior (4-Year),2.68,Satisfactory
+1260,Jessica Taylor,jessica.taylor@student.example.edu,English,Faculty of Humanities,2020,Junior (4-Year),2.29,Warning
+1261,Thomas Moore,thomasmoore@student.example.edu,Philosophy,Faculty of Humanities,2021,Senior (4-Year),2.78,Satisfactory
+1262,Sarah Jackson,sjackson@student.example.edu,Education,Faculty of Education,2022,Senior (3-Year),2.96,Satisfactory
+1263,Charles Martin,martin.charles@student.example.edu,Nursing,Faculty of Health Sciences,2023,Senior (3-Year),2.82,Satisfactory
+1264,Karen Lee,karen.lee@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Senior (4-Year),3.03,Good
+1265,Christopher Perez,christopherperez@student.example.edu,Engineering,Faculty of Science and Technology,2021,Senior (4-Year),2.7,Satisfactory
+1266,Nancy Thompson,nthompson@student.example.edu,Business Administration,Faculty of Business and Management,2022,Senior (3-Year),3.03,Good
+1267,Daniel White,white.daniel@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Freshman (4-Year),1.82,Probation
+1268,Lisa Harris,lisa.harris@student.example.edu,Physics,Faculty of Science and Technology,2020,Senior (4-Year),2.96,Satisfactory
+1269,Matthew Sanchez,matthewsanchez@student.example.edu,Biology,Faculty of Natural Sciences,2021,Senior (4-Year),3.12,Good
+1270,Betty Clark,bclark@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Senior (4-Year),2.28,Warning
+1271,Anthony Ramirez,ramirez.anthony@student.example.edu,Economics,Faculty of Social Sciences,2023,Junior (4-Year),2.95,Satisfactory
+1272,Helen Lewis,helen.lewis@student.example.edu,Psychology,Faculty of Social Sciences,2020,Senior (4-Year),2.46,Warning
+1273,Mark Robinson,markrobinson@student.example.edu,Sociology,Faculty of Social Sciences,2021,Senior (4-Year),2.59,Satisfactory
+1274,Sandra Walker,swalker@student.example.edu,Political Science,Faculty of Social Sciences,2022,Sophomore (4-Year),3.17,Good
+1275,James Smith,smith.james@student.example.edu,History,Faculty of Humanities,2023,Junior (4-Year),3.65,Excellent
+1276,Mary Johnson,mary.johnson@student.example.edu,English,Faculty of Humanities,2020,Senior (4-Year),2.82,Satisfactory
+1277,John Williams,johnwilliams@student.example.edu,Philosophy,Faculty of Humanities,2021,Senior (4-Year),3.39,Good
+1278,Patricia Brown,pbrown@student.example.edu,Education,Faculty of Education,2022,Senior (3-Year),3.15,Good
+1279,Robert Jones,jones.robert@student.example.edu,Nursing,Faculty of Health Sciences,2023,Senior (3-Year),3.04,Good
+1280,Jennifer Garcia,jennifer.garcia@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Senior (4-Year),3.38,Good
+1281,Michael Miller,michaelmiller@student.example.edu,Engineering,Faculty of Science and Technology,2021,Sophomore (4-Year),3.25,Good
+1282,Linda Davis,ldavis@student.example.edu,Business Administration,Faculty of Business and Management,2022,Senior (3-Year),2.09,Warning
+1283,William Rodriguez,rodriguez.william@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Junior (4-Year),3.49,Good
+1284,Elizabeth Martinez,elizabeth.martinez@student.example.edu,Physics,Faculty of Science and Technology,2020,Senior (4-Year),2.91,Satisfactory
+1285,David Hernandez,davidhernandez@student.example.edu,Biology,Faculty of Natural Sciences,2021,Senior (4-Year),2.42,Warning
+1286,Barbara Lopez,blopez@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Senior (4-Year),2.65,Satisfactory
+1287,Richard Wilson,wilson.richard@student.example.edu,Economics,Faculty of Social Sciences,2023,Junior (4-Year),3.04,Good
+1288,Susan Anderson,susan.anderson@student.example.edu,Psychology,Faculty of Social Sciences,2020,Junior (4-Year),2.44,Warning
+1289,Joseph Thomas,josephthomas@student.example.edu,Sociology,Faculty of Social Sciences,2021,Senior (4-Year),3.27,Good
+1290,Jessica Taylor,jtaylor@student.example.edu,Political Science,Faculty of Social Sciences,2022,Senior (4-Year),2.31,Warning
+1291,Thomas Moore,moore.thomas@student.example.edu,History,Faculty of Humanities,2023,Junior (4-Year),2.63,Satisfactory
+1292,Sarah Jackson,sarah.jackson@student.example.edu,English,Faculty of Humanities,2020,Senior (4-Year),3.01,Good
+1293,Charles Martin,charlesmartin@student.example.edu,Philosophy,Faculty of Humanities,2021,Senior (4-Year),3.8,Excellent
+1294,Karen Lee,klee@student.example.edu,Education,Faculty of Education,2022,Senior (3-Year),1.65,Probation
+1295,Christopher Perez,perez.christopher@student.example.edu,Nursing,Faculty of Health Sciences,2023,Freshman (3-Year),2.47,Warning
+1296,Nancy Thompson,nancy.thompson@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Senior (4-Year),3.03,Good
+1297,Daniel White,danielwhite@student.example.edu,Engineering,Faculty of Science and Technology,2021,Senior (4-Year),2.96,Satisfactory
+1298,Lisa Harris,lharris@student.example.edu,Business Administration,Faculty of Business and Management,2022,Senior (3-Year),2.89,Satisfactory
+1299,Matthew Sanchez,sanchez.matthew@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Junior (4-Year),2.36,Warning
+1300,Betty Clark,betty.clark@student.example.edu,Physics,Faculty of Science and Technology,2020,Senior (4-Year),3.13,Good
+1301,Anthony Ramirez,anthonyramirez@student.example.edu,Biology,Faculty of Natural Sciences,2021,Senior (4-Year),4.0,Excellent
+1302,Helen Lewis,hlewis@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Sophomore (4-Year),2.43,Warning
+1303,Mark Robinson,robinson.mark@student.example.edu,Economics,Faculty of Social Sciences,2023,Junior (4-Year),3.39,Good
+1304,Sandra Walker,sandra.walker@student.example.edu,Psychology,Faculty of Social Sciences,2020,Senior (4-Year),2.97,Satisfactory
+1305,James Smith,jamessmith@student.example.edu,Sociology,Faculty of Social Sciences,2021,Senior (4-Year),2.53,Satisfactory
+1306,Mary Johnson,mjohnson@student.example.edu,Political Science,Faculty of Social Sciences,2022,Senior (4-Year),2.38,Warning
+1307,John Williams,williams.john@student.example.edu,History,Faculty of Humanities,2023,Junior (4-Year),2.44,Warning
+1308,Patricia Brown,patricia.brown@student.example.edu,English,Faculty of Humanities,2020,Senior (4-Year),3.37,Good
+1309,Robert Jones,robertjones@student.example.edu,Philosophy,Faculty of Humanities,2021,Sophomore (4-Year),3.37,Good
+1310,Jennifer Garcia,jgarcia@student.example.edu,Education,Faculty of Education,2022,Senior (3-Year),3.85,Excellent
+1311,Michael Miller,miller.michael@student.example.edu,Nursing,Faculty of Health Sciences,2023,Senior (3-Year),3.94,Excellent
+1312,Linda Davis,linda.davis@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Senior (4-Year),2.94,Satisfactory
+1313,William Rodriguez,williamrodriguez@student.example.edu,Engineering,Faculty of Science and Technology,2021,Senior (4-Year),3.26,Good
+1314,Elizabeth Martinez,emartinez@student.example.edu,Business Administration,Faculty of Business and Management,2022,Senior (3-Year),2.93,Satisfactory
+1315,David Hernandez,hernandez.david@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Junior (4-Year),3.14,Good
+1316,Barbara Lopez,barbara.lopez@student.example.edu,Physics,Faculty of Science and Technology,2020,Junior (4-Year),2.83,Satisfactory
+1317,Richard Wilson,richardwilson@student.example.edu,Biology,Faculty of Natural Sciences,2021,Senior (4-Year),3.14,Good
+1318,Susan Anderson,sanderson@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Senior (4-Year),2.74,Satisfactory
+1319,Joseph Thomas,thomas.joseph@student.example.edu,Economics,Faculty of Social Sciences,2023,Junior (4-Year),3.56,Excellent
+1320,Jessica Taylor,jessica.taylor@student.example.edu,Psychology,Faculty of Social Sciences,2020,Senior (4-Year),2.04,Warning
+1321,Thomas Moore,thomasmoore@student.example.edu,Sociology,Faculty of Social Sciences,2021,Senior (4-Year),3.4,Good
+1322,Sarah Jackson,sjackson@student.example.edu,Political Science,Faculty of Social Sciences,2022,Senior (4-Year),2.86,Satisfactory
+1323,Charles Martin,martin.charles@student.example.edu,History,Faculty of Humanities,2023,Freshman (4-Year),2.94,Satisfactory
+1324,Karen Lee,karen.lee@student.example.edu,English,Faculty of Humanities,2020,Senior (4-Year),2.89,Satisfactory
+1325,Christopher Perez,christopherperez@student.example.edu,Philosophy,Faculty of Humanities,2021,Senior (4-Year),3.45,Good
+1326,Nancy Thompson,nthompson@student.example.edu,Education,Faculty of Education,2022,Senior (3-Year),3.38,Good
+1327,Daniel White,white.daniel@student.example.edu,Nursing,Faculty of Health Sciences,2023,Senior (3-Year),2.53,Satisfactory
+1328,Lisa Harris,lisa.harris@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Senior (4-Year),3.32,Good
+1329,Matthew Sanchez,matthewsanchez@student.example.edu,Engineering,Faculty of Science and Technology,2021,Senior (4-Year),2.0,Warning
+1330,Betty Clark,bclark@student.example.edu,Business Administration,Faculty of Business and Management,2022,Sophomore (3-Year),1.77,Probation
+1331,Anthony Ramirez,ramirez.anthony@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Junior (4-Year),3.53,Excellent
+1333,Helen Lewis,helenlewis@student.example.edu,Biology,Faculty of Natural Sciences,2021,Senior (4-Year),2.64,Satisfactory
+1334,Mark Robinson,mrobinson@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Senior (4-Year),2.89,Satisfactory
+1335,Sandra Walker,walker.sandra@student.example.edu,Economics,Faculty of Social Sciences,2023,Junior (4-Year),2.99,Satisfactory
+1336,James Smith,james.smith@student.example.edu,Psychology,Faculty of Social Sciences,2020,Senior (4-Year),2.7,Satisfactory
+1337,Mary Johnson,maryjohnson@student.example.edu,Sociology,Faculty of Social Sciences,2021,Sophomore (4-Year),2.52,Satisfactory
+1338,John Williams,jwilliams@student.example.edu,Political Science,Faculty of Social Sciences,2022,Senior (4-Year),3.11,Good
+1339,Patricia Brown,brown.patricia@student.example.edu,History,Faculty of Humanities,2023,Junior (4-Year),2.96,Satisfactory
+1340,Robert Jones,robert.jones@student.example.edu,English,Faculty of Humanities,2020,Senior (4-Year),3.03,Good
+1341,Jennifer Garcia,jennifergarcia@student.example.edu,Philosophy,Faculty of Humanities,2021,Senior (4-Year),2.46,Warning
+1342,Michael Miller,mmiller@student.example.edu,Education,Faculty of Education,2022,Senior (3-Year),2.4,Warning
+1343,Linda Davis,davis.linda@student.example.edu,Nursing,Faculty of Health Sciences,2023,Senior (3-Year),2.22,Warning
+1344,William Rodriguez,william.rodriguez@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Junior (4-Year),2.75,Satisfactory
+1345,Elizabeth Martinez,elizabethmartinez@student.example.edu,Engineering,Faculty of Science and Technology,2021,Senior (4-Year),3.4,Good
+1346,David Hernandez,dhernandez@student.example.edu,Business Administration,Faculty of Business and Management,2022,Senior (3-Year),2.16,Warning
+1347,Barbara Lopez,lopez.barbara@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Junior (4-Year),3.0,Good
+1348,Richard Wilson,richard.wilson@student.example.edu,Physics,Faculty of Science and Technology,2020,Senior (4-Year),3.11,Good
+1349,Susan Anderson,susananderson@student.example.edu,Biology,Faculty of Natural Sciences,2021,Senior (4-Year),2.33,Warning
+1350,Joseph Thomas,jthomas@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Senior (4-Year),3.49,Good
+1351,Jessica Taylor,taylor.jessica@student.example.edu,Economics,Faculty of Social Sciences,2023,Sophomore (4-Year),3.1,Good
+1352,Thomas Moore,thomas.moore@student.example.edu,Psychology,Faculty of Social Sciences,2020,Senior (4-Year),3.1,Good
+1353,Sarah Jackson,sarahjackson@student.example.edu,Sociology,Faculty of Social Sciences,2021,Senior (4-Year),2.3,Warning
+1354,Charles Martin,cmartin@student.example.edu,Political Science,Faculty of Social Sciences,2022,Senior (4-Year),3.15,Good
+1355,Karen Lee,lee.karen@student.example.edu,History,Faculty of Humanities,2023,Junior (4-Year),3.62,Excellent
+1356,Christopher Perez,christopher.perez@student.example.edu,English,Faculty of Humanities,2020,Senior (4-Year),3.18,Good
+1357,Nancy Thompson,nancythompson@student.example.edu,Philosophy,Faculty of Humanities,2021,Senior (4-Year),3.14,Good
+1358,Daniel White,dwhite@student.example.edu,Education,Faculty of Education,2022,Sophomore (3-Year),3.6,Excellent
+1359,Lisa Harris,harris.lisa@student.example.edu,Nursing,Faculty of Health Sciences,2023,Sophomore (3-Year),1.97,Probation
+1360,Matthew Sanchez,matthew.sanchez@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Senior (4-Year),2.51,Satisfactory
+1361,Betty Clark,bettyclark@student.example.edu,Engineering,Faculty of Science and Technology,2021,Senior (4-Year),2.46,Warning
+1362,Anthony Ramirez,aramirez@student.example.edu,Business Administration,Faculty of Business and Management,2022,Senior (3-Year),3.0,Good
+1363,Helen Lewis,lewis.helen@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Junior (4-Year),3.23,Good
+1364,Mark Robinson,mark.robinson@student.example.edu,Physics,Faculty of Science and Technology,2020,Senior (4-Year),2.22,Warning
+1365,Sandra Walker,sandrawalker@student.example.edu,Biology,Faculty of Natural Sciences,2021,Sophomore (4-Year),2.45,Warning
+1366,James Smith,jsmith@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Senior (4-Year),3.13,Good
+1367,Mary Johnson,johnson.mary@student.example.edu,Economics,Faculty of Social Sciences,2023,Junior (4-Year),3.47,Good
+1368,John Williams,john.williams@student.example.edu,Psychology,Faculty of Social Sciences,2020,Senior (4-Year),2.88,Satisfactory
+1369,Patricia Brown,patriciabrown@student.example.edu,Sociology,Faculty of Social Sciences,2021,Senior (4-Year),2.77,Satisfactory
+1370,Robert Jones,rjones@student.example.edu,Political Science,Faculty of Social Sciences,2022,Senior (4-Year),3.45,Good
+1371,Jennifer Garcia,garcia.jennifer@student.example.edu,History,Faculty of Humanities,2023,Junior (4-Year),2.72,Satisfactory
+1372,Michael Miller,michael.miller@student.example.edu,English,Faculty of Humanities,2020,Junior (4-Year),3.14,Good
+1373,Linda Davis,lindadavis@student.example.edu,Philosophy,Faculty of Humanities,2021,Senior (4-Year),3.2,Good
+1374,William Rodriguez,wrodriguez@student.example.edu,Education,Faculty of Education,2022,Senior (3-Year),3.13,Good
+1375,Elizabeth Martinez,martinez.elizabeth@student.example.edu,Nursing,Faculty of Health Sciences,2023,Senior (3-Year),2.91,Satisfactory
+1376,David Hernandez,david.hernandez@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Senior (4-Year),3.43,Good
+1377,Barbara Lopez,barbaralopez@student.example.edu,Engineering,Faculty of Science and Technology,2021,Senior (4-Year),2.56,Satisfactory
+1378,Richard Wilson,rwilson@student.example.edu,Business Administration,Faculty of Business and Management,2022,Senior (3-Year),2.44,Warning
+1379,Susan Anderson,anderson.susan@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Sophomore (4-Year),3.78,Excellent
+1380,Joseph Thomas,joseph.thomas@student.example.edu,Physics,Faculty of Science and Technology,2020,Senior (4-Year),3.05,Good
+1381,Jessica Taylor,jessicataylor@student.example.edu,Biology,Faculty of Natural Sciences,2021,Senior (4-Year),2.43,Warning
+1382,Thomas Moore,tmoore@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Senior (4-Year),3.75,Excellent
+1383,Sarah Jackson,jackson.sarah@student.example.edu,Economics,Faculty of Social Sciences,2023,Junior (4-Year),2.29,Warning
+1384,Charles Martin,charles.martin@student.example.edu,Psychology,Faculty of Social Sciences,2020,Senior (4-Year),3.06,Good
+1385,Karen Lee,karenlee@student.example.edu,Sociology,Faculty of Social Sciences,2021,Senior (4-Year),2.07,Warning
+1386,Christopher Perez,cperez@student.example.edu,Political Science,Faculty of Social Sciences,2022,Sophomore (4-Year),2.08,Warning
+1387,Nancy Thompson,thompson.nancy@student.example.edu,History,Faculty of Humanities,2023,Junior (4-Year),2.85,Satisfactory
+1388,Daniel White,daniel.white@student.example.edu,English,Faculty of Humanities,2020,Senior (4-Year),2.71,Satisfactory
+1389,Lisa Harris,lisaharris@student.example.edu,Philosophy,Faculty of Humanities,2021,Senior (4-Year),2.88,Satisfactory
+1390,Matthew Sanchez,msanchez@student.example.edu,Education,Faculty of Education,2022,Senior (3-Year),2.1,Warning
+1391,Betty Clark,clark.betty@student.example.edu,Nursing,Faculty of Health Sciences,2023,Senior (3-Year),2.25,Warning
+1392,Anthony Ramirez,anthony.ramirez@student.example.edu,Computer Science,Faculty of Science and Technology,2020,Senior (4-Year),3.04,Good
+1393,Helen Lewis,helenlewis@student.example.edu,Engineering,Faculty of Science and Technology,2021,Sophomore (4-Year),3.05,Good
+1394,Mark Robinson,mrobinson@student.example.edu,Business Administration,Faculty of Business and Management,2022,Senior (3-Year),3.46,Good
+1395,Sandra Walker,walker.sandra@student.example.edu,Mathematics,Faculty of Science and Technology,2023,Junior (4-Year),3.27,Good
+1396,James Smith,james.smith@student.example.edu,Physics,Faculty of Science and Technology,2020,Senior (4-Year),3.19,Good
+1397,Mary Johnson,maryjohnson@student.example.edu,Biology,Faculty of Natural Sciences,2021,Senior (4-Year),3.08,Good
+1398,John Williams,jwilliams@student.example.edu,Chemistry,Faculty of Natural Sciences,2022,Senior (4-Year),2.59,Satisfactory
+1399,Patricia Brown,brown.patricia@student.example.edu,Economics,Faculty of Social Sciences,2023,Junior (4-Year),3.91,Excellent
+1400,Robert Jones,robert.jones@student.example.edu,Psychology,Faculty of Social Sciences,2020,Junior (4-Year),2.57,Satisfactory

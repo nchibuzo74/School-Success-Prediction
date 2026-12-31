@@ -1,0 +1,17 @@
+Faculty,Department,Total_Students,Predicted_Pass,Avg_Pass_Probability,Pass_Rate
+Faculty of Business and Management,Business Administration,25,21,0.643,84.0
+Faculty of Education,Education,25,17,0.621,68.0
+Faculty of Health Sciences,Nursing,25,20,0.61,80.0
+Faculty of Humanities,English,24,22,0.674,91.7
+Faculty of Humanities,History,24,20,0.645,83.3
+Faculty of Humanities,Philosophy,25,21,0.664,84.0
+Faculty of Natural Sciences,Biology,25,21,0.639,84.0
+Faculty of Natural Sciences,Chemistry,25,21,0.636,84.0
+Faculty of Science and Technology,Computer Science,24,22,0.666,91.7
+Faculty of Science and Technology,Engineering,25,21,0.654,84.0
+Faculty of Science and Technology,Mathematics,25,23,0.681,92.0
+Faculty of Science and Technology,Physics,24,21,0.68,87.5
+Faculty of Social Sciences,Economics,25,22,0.651,88.0
+Faculty of Social Sciences,Political Science,25,22,0.651,88.0
+Faculty of Social Sciences,Psychology,25,22,0.635,88.0
+Faculty of Social Sciences,Sociology,24,21,0.624,87.5

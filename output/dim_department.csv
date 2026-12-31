@@ -1,0 +1,17 @@
+Dept_ID,Department,Department_Email,Faculty,Total_Students,Pass_Rate
+1,Business Administration,businessadministration.head@example.edu,Faculty of Business and Management,25,84.0
+2,Education,education.head@example.edu,Faculty of Education,25,68.0
+3,Nursing,nursing.head@example.edu,Faculty of Health Sciences,25,80.0
+4,English,english.head@example.edu,Faculty of Humanities,24,91.7
+5,History,history.head@example.edu,Faculty of Humanities,24,83.3
+6,Philosophy,philosophy.head@example.edu,Faculty of Humanities,25,84.0
+7,Biology,biology.head@example.edu,Faculty of Natural Sciences,25,84.0
+8,Chemistry,chemistry.head@example.edu,Faculty of Natural Sciences,25,84.0
+9,Computer Science,computerscience.head@example.edu,Faculty of Science and Technology,24,91.7
+10,Engineering,engineering.head@example.edu,Faculty of Science and Technology,25,84.0
+11,Mathematics,mathematics.head@example.edu,Faculty of Science and Technology,25,92.0
+12,Physics,physics.head@example.edu,Faculty of Science and Technology,24,87.5
+13,Economics,economics.head@example.edu,Faculty of Social Sciences,25,88.0
+14,Political Science,politicalscience.head@example.edu,Faculty of Social Sciences,25,88.0
+15,Psychology,psychology.head@example.edu,Faculty of Social Sciences,25,88.0
+16,Sociology,sociology.head@example.edu,Faculty of Social Sciences,24,87.5

@@ -1,0 +1,10 @@
+Metric,Value
+Total Students,395
+Predicted PASS,337
+Predicted FAIL,58
+HIGH RISK Students,12
+MEDIUM RISK Students,127
+LOW RISK Students,256
+CRITICAL Intervention Needed,12
+Model Accuracy (Full Dataset),88.61%
+Pass Rate (Predicted),85.32%
